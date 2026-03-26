@@ -1,0 +1,39 @@
+{
+  "7523610531": {
+    "lang": "bengali",
+    "lang_code": "bn",
+    "mode": "tts",
+    "history": [
+      {
+        "timestamp": "2026-03-26T15:56:31.899355",
+        "type": "translation",
+        "input": "Hello who are you",
+        "output": "Hello who are you"
+      },
+      {
+        "timestamp": "2026-03-26T15:57:54.592469",
+        "type": "translation",
+        "input": "Hello who are you",
+        "output": "হ্যালো আপনি কে"
+      },
+      {
+        "timestamp": "2026-03-26T15:58:16.042339",
+        "type": "translation",
+        "input": "Ken you know that I have to go out for the same time and then I am a little nervous",
+        "output": "কেন আপনি জানেন যে আমাকে একই সময়ের জন্য বাইরে যেতে হবে এবং তারপর আমি একটু নার্ভাস"
+      },
+      {
+        "timestamp": "2026-03-26T16:04:32.922741",
+        "type": "tts",
+        "input": "He'll love 💕 to be honest with me and I don't think so I think 😔 will be a good one to create the same place as a",
+        "output": "Voice generated"
+      },
+      {
+        "timestamp": "2026-03-26T16:05:54.063081",
+        "type": "translation",
+        "input": "Hello who is this write off the way. I'm interested in the new information and the way you want to create a. I'm not 🚭 sure what is this year science team is a good thing to create a professional Ml and then the other one is.",
+        "output": "হ্যালো কে এই পথ বন্ধ. আমি নতুন তথ্য এবং আপনি যেভাবে তৈরি করতে চান তাতে আগ্রহী। আমি নিশ্চিত নই 🚭 কি এই বছর বিজ্ঞান দল একটি পেশাদার Ml তৈরি করা একটি ভাল জিনিস এবং তারপর অন্য একটি হয়."
+      }
+    ]
+  }
+}
